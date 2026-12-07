@@ -1,36 +1,32 @@
 {
   "unal": {
-    "estado": "matriculas",
-    "fuente": "https://admisiones.unal.edu.co/",
-    "apertura": "2026-07-06",
-    "cierre": "2026-08-24",
-    "evidencia": "Si es admitido, enviar los documentos requeridos a la respectiva División de Registro y Matrícula, teniendo en cuenta el calendario establecido. Del 17 al 23 de noviembre.",
+    "estado": "cerradas",
+    "fuente": "https://admisiones.unal.edu.co/pregrado/",
+    "apertura": null,
+    "cierre": null,
+    "evidencia": "Convocatoria de admisión para el periodo 2027-01",
     "confirmado": true,
-    "consultado": "2026-11-23",
-    "pendiente": {
-      "estado": "cerradas",
-      "desde": "2026-11-30",
-      "fuente": "https://admisiones.unal.edu.co"
-    }
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "udea": {
     "estado": "cerradas",
     "fuente": "https://www.udea.edu.co/wps/portal/udea/web/inicio/estudiar-udea",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "Los interesados podrán realizar el proceso de inscripción hasta el 14 de septiembre de 2026. ... y los resultados se conocerán el 11 de noviembre.",
+    "apertura": "2026-08-14",
+    "cierre": "2026-09-14",
+    "evidencia": "La etapa de inscripción para los programas de pregrado del primer semestre de 2027 llega a su fin el próximo 14 de septiembre de 2026",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "univalle": {
     "estado": "cerradas",
-    "fuente": "https://admisiones.univalle.edu.co",
+    "fuente": "https://admisiones.univalle.edu.co/",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Fechas de la inscripción 2027-1. Cali: 23 de septiembre al 10 de noviembre. Resultados: 25 de noviembre de 2026. Sedes regionales: 23 de septiembre al 18 de noviembre.",
+    "evidencia": "PREGRADO 2026-1",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "uis": {
@@ -41,7 +37,11 @@
     "evidencia": "informamos a toda la comunidad que se encuentran abiertas las inscripciones para los programas. a distancia y virtual de la UIS por petición de ustedes ampliamos las fechas hasta el 7 de diciembre. para realizar el pago de la inscripción y ",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "cerradas",
+      "desde": "2026-12-07",
+      "fuente": "https://inscripciones.uis.edu.co/es/admisiones"
+    }
   },
   "uptc": {
     "estado": "abiertas",
@@ -51,52 +51,50 @@
     "evidencia": "Podrán realizarse de manera permanente durante el proceso de venta de PINES e inscripción al primer semestre 2027 (Hasta el 4 de febrero de 2027).",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
-  },
-  "unicartagena": {
-    "estado": "abiertas",
-    "fuente": "https://www.unicartagena.edu.co/web/admisiones/pregrado-presencial",
-    "apertura": "2026-09-01",
-    "cierre": "2026-11-06",
-    "evidencia": "Inscripciones Página Web (Plataforma Académica SMA): Hasta el 6 de noviembre de 2026.",
-    "confirmado": true,
-    "consultado": "2026-11-02",
     "pendiente": {
       "estado": "cerradas",
-      "desde": "2026-11-30",
-      "fuente": "https://sma.unicartagena.edu.co:8443/Smaix20/vista/admisiones/convocatorias/formCalls.jsp"
-    },
-    "ultimoIntento": "2026-11-23",
-    "motivo": "estado no válido"
+      "desde": "2026-12-07",
+      "fuente": "https://www.uptc.edu.co/sitio/portal/sitios/universidad/vic_aca/adm_reg/"
+    }
+  },
+  "unicartagena": {
+    "estado": "cerradas",
+    "fuente": "https://sma.unicartagena.edu.co:8443/Smaix20/vista/admisiones/convocatorias/formCalls.jsp",
+    "apertura": "2026-09-01",
+    "cierre": "2026-11-18",
+    "evidencia": "Inscripciones Página Web (Plataforma Académica SMA): Hasta el 18 de noviembre de 2026",
+    "confirmado": true,
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "uniatlantico": {
     "estado": "cerradas",
     "fuente": "https://www.uniatlantico.edu.co/admisiones/",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "Las inscripciones gratuitas estarán habilitadas del 22 de octubre al 2 de noviembre para los aspirantes que cumplan los requisitos. El proceso con PIN se realizará del 4 al 9 de noviembre.",
+    "apertura": "2026-10-22",
+    "cierre": "2026-11-09",
+    "evidencia": "La Universidad del Atlántico publicó los resultados del proceso de admisión para el periodo académico 2027-1",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "ucaldas": {
     "estado": "cerradas",
     "fuente": "https://www.ucaldas.edu.co/portal/admisiones/",
-    "apertura": null,
+    "apertura": "2026-10-01",
     "cierre": null,
-    "evidencia": "El proceso estará habilitado hasta el 22 de octubre de 2026, fecha límite para diligenciar y realizar el pago en línea del formulario.",
+    "evidencia": "Publicación lista de admitidos y no admitidos a los programas de: 25 de noviembre de 2026",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "unicauca": {
     "estado": "abiertas",
-    "fuente": "https://www.unicauca.edu.co/Inscripciones_Aspirantes_Pregrado.html",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "Proceso de Admisión a los programas de Pregrado - I periodo académico de 2027 Aplicativo de Inscripciones.",
+    "fuente": "https://www.unicauca.edu.co",
+    "apertura": "2026-11-17",
+    "cierre": "2026-12-11",
+    "evidencia": "se encuentran abiertas las inscripciones para nuestros programas de pregrado a partir del 17 de noviembre, hasta el 11 de diciembre de 2026",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "udenar": {
@@ -108,20 +106,18 @@
     "confirmado": true,
     "consultado": "2026-10-12",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "ut": {
     "estado": "abiertas",
     "fuente": "https://aspirantes.ut.edu.co/pregrado.html",
-    "apertura": "2026-10-19",
-    "cierre": "2026-12-18",
-    "evidencia": "Inscripciones en línea, Del 19 de octubre al 18 de diciembre de 2026.",
+    "apertura": null,
+    "cierre": null,
+    "evidencia": "INSCRIPCIONES PREGRADO SEMESTRE A 2027",
     "confirmado": true,
-    "consultado": "2026-11-23",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unimagdalena": {
     "estado": "cerradas",
@@ -132,7 +128,7 @@
     "confirmado": true,
     "consultado": "2026-11-23",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "unicordoba": {
@@ -144,7 +140,7 @@
     "confirmado": true,
     "consultado": "2026-11-23",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "unisucre": {
@@ -155,7 +151,11 @@
     "evidencia": "Inscripción del semestre 2027-1 del 14 de septiembre al 6 de noviembre de 2026. Inscripción en línea. Del 30 de octubre al 22 de noviembre de 2026.",
     "confirmado": true,
     "consultado": "2026-11-23",
-    "pendiente": null,
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://unisucre.edu.co"
+    },
     "ultimoIntento": "2026-11-30",
     "motivo": "estado no válido"
   },
@@ -168,7 +168,7 @@
     "confirmado": true,
     "consultado": "2026-10-12",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "unicesar": {
@@ -180,7 +180,7 @@
     "confirmado": true,
     "consultado": "2026-11-02",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "ufps": {
@@ -191,7 +191,11 @@
     "evidencia": "Los aspirantes podían adquirir el PIN hasta el 30 de octubre de 2026 y cargar documentos hasta el 6 de noviembre de 2026.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://ww2.ufps.edu.co/universidad/perfiles/aspirantes/952"
+    }
   },
   "unipamplona": {
     "estado": "abiertas",
@@ -201,7 +205,11 @@
     "evidencia": "Inscripciones: 24 de Octubre al 30 de Noviembre de 2026",
     "confirmado": true,
     "consultado": "2026-11-02",
-    "pendiente": null,
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.unipamplona.edu.co"
+    },
     "ultimoIntento": "2026-11-30",
     "motivo": "estado no válido"
   },
@@ -213,16 +221,20 @@
     "evidencia": "Tenemos 32 programas de pregrado, en las modalidades presencial, a distancia y virtual, a los que podrás inscribirte hasta el 11 de diciembre de 2026.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.uniquindio.edu.co/aspirantes/"
+    }
   },
   "udistrital": {
     "estado": "matriculas",
     "fuente": "https://www.udistrital.edu.co/admisiones/",
     "apertura": "2026-09-16",
-    "cierre": "2026-11-04",
-    "evidencia": "Publicación de resultados: 22 de noviembre y 7 de diciembre de 2026. Proceso de matrícula aspirantes admitidos para el periodo académico 2027-1.",
+    "cierre": "2026-11-03",
+    "evidencia": "Del 07 al 11 de diciembre de 2026 diligencie el formulario disponible en el enlace: https://www.udistrital.edu.co/admisiones/index.php/form/legalizacion-admitidos-2027-1",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "upn": {
@@ -233,7 +245,9 @@
     "evidencia": "Inscripción del 28 de septiembre al 8 de noviembre del 2026.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "unad": {
     "estado": "abiertas",
@@ -243,7 +257,11 @@
     "evidencia": "Inscripción y matrícula de estudiantes nuevos y antiguos. 29 de septiembre 2026 al 20 de enero de 2027",
     "confirmado": true,
     "consultado": "2026-11-16",
-    "pendiente": null,
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://estudios.unad.edu.co"
+    },
     "ultimoIntento": "2026-11-30",
     "motivo": "estado no válido"
   },
@@ -256,9 +274,9 @@
     "confirmado": true,
     "consultado": "2026-11-02",
     "pendiente": {
-      "estado": "abiertas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.sena.edu.co/es-co/noticias/Paginas/noticia.aspx?IdNoticia=8611"
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://betowa.sena.edu.co"
     },
     "ultimoIntento": "2026-11-23",
     "motivo": "estado no válido"
@@ -271,7 +289,11 @@
     "evidencia": "Inscripciones: Del 01 de septiembre al 31 de octubre.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.ucundinamarca.edu.co/index.php/aspirante"
+    }
   },
   "unicolmayor": {
     "estado": "abiertas",
@@ -282,24 +304,18 @@
     "confirmado": true,
     "consultado": "2026-11-23",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "fuente no oficial"
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "usco": {
-    "estado": "abiertas",
-    "fuente": "https://www.usco.edu.co/es/estudia-en-la-usco/proceso-de-admisiones-periodo-2027-1/",
+    "estado": "matriculas",
+    "fuente": "https://www.usco.edu.co/es/estudia-en-la-usco/",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Proceso de Admisiones PERÍODO 2027-1, Universidad Surcolombiana.",
+    "evidencia": "Proceso de Admisiones PERÍODO 2027-1",
     "confirmado": true,
-    "consultado": "2026-10-05",
-    "pendiente": {
-      "estado": "matriculas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.usco.edu.co/documentos/Acuerdo%20CA%20030%20de%202026%20Proceso%20de%20Admisiones%20PREGRADO%20Periodo%202027-1.pdf"
-    },
-    "ultimoIntento": "2026-11-23",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unillanos": {
     "estado": "abiertas",
@@ -309,7 +325,11 @@
     "evidencia": "Inscripciones Abiertas Primer Periodo 2027. Del 30 de septiembre al 03 de diciembre de 2026.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.unillanos.edu.co"
+    }
   },
   "uniamazonia": {
     "estado": "abiertas",
@@ -319,7 +339,11 @@
     "evidencia": "Las inscripciones para pregrados y posgrados de la Universidad de la Amazonia para el periodo 2027-II ya están abiertas. Fechas: 24 de septiembre al 2 de diciembre.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.uniamazonia.edu.co"
+    }
   },
   "unipacifico": {
     "estado": "abiertas",
@@ -329,7 +353,11 @@
     "evidencia": "INSCRIPCIONES ABIERTAS 2027-1",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.unipacifico.edu.co"
+    }
   },
   "utch": {
     "estado": "abiertas",
@@ -339,21 +367,19 @@
     "evidencia": "La Universidad Tecnológica del Chocó abrió inscripciones para el semestre 2027-1. Fechas: 17 de noviembre hasta el 30 de diciembre de 2026.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "utp": {
-    "estado": "cerradas",
-    "fuente": "https://www.utp.edu.co/gestion-comunicacion/noticias/tu-proximo-gran-paso-comienza-en-la-utp-inscribete-para-el-primer-semestre-de-2027/",
-    "apertura": null,
+    "estado": "matriculas",
+    "fuente": "https://www.utp.edu.co",
+    "apertura": "2026-10-08",
     "cierre": "2026-11-11",
-    "evidencia": "Hasta el 11 de noviembre, estarán abiertas las inscripciones para el periodo académico 2027-1.",
+    "evidencia": "Pago de matrícula financiera aspirantes primer semestre de 2027: Del 01 al 15 de diciembre de 2026.",
     "confirmado": true,
-    "consultado": "2026-11-23",
-    "pendiente": {
-      "estado": "matriculas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.utp.edu.co/portal-principal"
-    }
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "umng": {
     "estado": "cerradas",
@@ -363,7 +389,11 @@
     "evidencia": "Pago y formalización en página web UMNG. Hasta el 26 de octubre de 2026.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://umng.edu.co/admisiones/"
+    }
   },
   "uniandes": {
     "estado": "abiertas",
@@ -373,16 +403,18 @@
     "evidencia": "¡Ya están abiertas las inscripciones para pregrado 2027-1! Tienes hasta el 07 de diciembre de 2026 para inscribirte al pregrado 2027-10 de la Universidad de los Andes.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "javeriana": {
     "estado": "abiertas",
-    "fuente": "https://www.javeriana.edu.co/admisiones/calendario",
+    "fuente": "https://www.javeriana.edu.co/admisiones",
     "apertura": "2025-11-19",
-    "cierre": "2026-12-04",
-    "evidencia": "Fechas de inscripción para Pregrado. ... Primer semestre de 2027. 11/19/2025. 12/04/2026.",
+    "cierre": "2026-12-14",
+    "evidencia": "Ingreso a primer semestre. Primer semestre de 2027.",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "uexternado": {
@@ -393,16 +425,20 @@
     "evidencia": "Las inscripciones para el periodo 2027-1 ya están abiertas.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.uexternado.edu.co"
+    }
   },
   "urosario": {
     "estado": "abiertas",
-    "fuente": "https://urosario.edu.co/aspirantes/pregrado",
+    "fuente": "https://urosario.edu.co",
     "apertura": "2026-08-12",
     "cierre": null,
     "evidencia": "CALENDARIO DE ADMISIONES 2027-1. 12. Ago 2026. Inicio de inscripciones.",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "unisabana": {
@@ -413,7 +449,11 @@
     "evidencia": "Inscripciones abiertas: 2027-1.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "matriculas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.unisabana.edu.co"
+    }
   },
   "eafit": {
     "estado": "abiertas",
@@ -422,7 +462,7 @@
     "cierre": null,
     "evidencia": "Inscripciones abiertas Pregrado 2027-1.",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "upb": {
@@ -433,32 +473,28 @@
     "evidencia": "¡Las admisiones para el periodo 2027-1 ya están abiertas!",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "uninorte": {
-    "estado": "cerradas",
-    "fuente": "https://www.uninorte.edu.co/web/admisiones/pregrado",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "No se encontraron fechas de inscripción de pregrado activas para el período 2027-1 directamente en el portal de admisiones al 2026-10-05.",
+    "estado": "abiertas",
+    "fuente": "https://www.uninorte.edu.co",
+    "apertura": "2026-08-18",
+    "cierre": "2026-12-15",
+    "evidencia": "Inscripciones abiertas para primer semestre de 2027 a partir del 18 de agosto hasta el 15 de diciembre.",
     "confirmado": true,
-    "consultado": "2026-10-05",
-    "pendiente": {
-      "estado": "abiertas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.uninorte.edu.co/web/admisiones"
-    },
-    "ultimoIntento": "2026-11-23",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "icesi": {
     "estado": "abiertas",
-    "fuente": "https://www.icesi.edu.co/admisiones-de-pregrado",
+    "fuente": "https://www.icesi.edu.co/pregrados/",
     "apertura": "2026-08-03",
     "cierre": null,
-    "evidencia": "Inscripciones: 03 de agosto de 2026",
+    "evidencia": "¡Estamos en inscripciones!",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "ces": {
@@ -470,40 +506,32 @@
     "confirmado": true,
     "consultado": "2026-11-09",
     "pendiente": {
-      "estado": "matriculas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.ces.edu.co"
+      "estado": "cerradas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.ces.edu.co/carreras-de-pregrado/proceso-de-inscripcion-pregrado/"
     },
     "ultimoIntento": "2026-11-23",
     "motivo": "estado no válido"
   },
   "unab": {
     "estado": "abiertas",
-    "fuente": "https://admisiones.unab.edu.co/",
+    "fuente": "https://unab.edu.co/quiero-ser-unab/pregrados/",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Abrimos el proceso de Admisión Directa 2027.",
+    "evidencia": "Inscripciones abiertas para programas de pregrado virtual",
     "confirmado": true,
-    "consultado": "2026-10-19",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unilibre": {
     "estado": "abiertas",
-    "fuente": "https://www.unilibre.edu.co/admisiones-y-registro/",
+    "fuente": "https://www.unilibre.edu.co/bogota/noticias/3189-abrimos-inscripciones-para-2027-1-ya-puedes-inscribirte-en-los-programas-de-pregrado-y-posgrados-de-bogota",
     "apertura": null,
-    "cierre": "2026-12-31",
-    "evidencia": "Matrículate antes del 31 de diciembre y mantén el valor del 2026. La inscripción para los programas de pregrado no tienen costo.",
+    "cierre": null,
+    "evidencia": "¡Abrimos inscripciones para 2027-1! Ya puedes inscribirte en los programas de pregrado y posgrados de Bogotá.",
     "confirmado": true,
-    "consultado": "2026-10-26",
-    "pendiente": {
-      "estado": "matriculas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.unilibre.edu.co/admisiones-y-registro/"
-    },
-    "ultimoIntento": "2026-11-23",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "usantotomas": {
     "estado": "abiertas",
@@ -514,17 +542,17 @@
     "confirmado": true,
     "consultado": "2026-10-26",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "ultimoIntento": "2026-12-07",
+    "motivo": "fuente no oficial"
   },
   "lasalle": {
     "estado": "abiertas",
-    "fuente": "https://www.lasalle.edu.co/admisiones-y-registro/proceso-de-inscripcion-pregrado",
-    "apertura": "2026-09-02",
-    "cierre": null,
-    "evidencia": "Proceso de inscripción 2027-1. event 2 Sep, 2026. Estudiantes de nuevo ingreso.",
+    "fuente": "https://www.lasalle.edu.co/noticias/admisiones-y-registro/ya-estan-abiertas-las-inscripciones-para-estudiar-en-unisalle-en-2027-1",
+    "apertura": "2026-09-01",
+    "cierre": "2027-01-29",
+    "evidencia": "La Universidad de La Salle abrió sus inscripciones para el primer semestre de 2027.",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "utadeo": {
@@ -535,113 +563,99 @@
     "evidencia": "PREGRADO. BOGOTÁ. Inscripciones abiertas.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "dice abiertas pero el cierre ya pasó"
   },
   "unbosque": {
     "estado": "abiertas",
-    "fuente": "https://www.unbosque.edu.co/inscripciones",
+    "fuente": "https://www.unbosque.edu.co/",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Inscribete ahora a la educación superior",
+    "evidencia": "Inscripciones Abiertas 2027-1",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "ucc": {
     "estado": "abiertas",
-    "fuente": "https://www.ucc.edu.co/inscripciones-y-admisiones/",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "Estás a un paso de iniciar tu proceso de inscripción para el período 2027-1. Inscripciones abiertas.",
+    "fuente": "https://ucc.edu.co",
+    "apertura": "2026-09-07",
+    "cierre": "2027-01-30",
+    "evidencia": "Inscripción: 7 de septiembre de 2026 al 30 de enero de 2027",
     "confirmado": true,
-    "consultado": "2026-10-26",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "uniminuto": {
     "estado": "abiertas",
-    "fuente": "https://www.uniminuto.edu/admisiones",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "Convocatoria abierta S1-2027.",
+    "fuente": "https://www.uniminuto.edu",
+    "apertura": "2026-11-23",
+    "cierre": "2026-12-28",
+    "evidencia": "Recepción de postulaciones: Del 23 de noviembre de 2026 al 28 de diciembre de 2026",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unisimon": {
     "estado": "abiertas",
-    "fuente": "https://www.unisimon.edu.co/admisiones",
+    "fuente": "https://www.unisimon.edu.co",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Admisión Pregrados ir",
+    "evidencia": "Inscripciones pregrado para el período académico",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "uao": {
     "estado": "abiertas",
-    "fuente": "https://www.uao.edu.co/inscripcion-online-pregrado/",
-    "apertura": "2026-09-07",
+    "fuente": "https://www.uao.edu.co",
+    "apertura": null,
     "cierre": null,
-    "evidencia": "Inicio de inscripciones: 7 de septiembre de 2026 (Programas híbridos y presenciales – cuatrimestral), Inicio de inscripciones: 28 de octubre de 2026 (Programas virtuales – Bimestral)",
+    "evidencia": "Estamos en inscripciones. Inscríbete aquí",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "udemedellin": {
     "estado": "abiertas",
-    "fuente": "https://www.udemedellin.edu.co/aspirantes/admisiones-y-registro/aspirante-nuevo/",
+    "fuente": "https://udemedellin.edu.co",
     "apertura": "2026-09-01",
     "cierre": null,
     "evidencia": "Inscripciones pregrado para el período académico 2027-1: A partir del 1 de septiembre",
     "confirmado": true,
-    "consultado": "2026-11-23",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "umb": {
     "estado": "abiertas",
-    "fuente": "https://umb.edu.co/aspirantes/",
+    "fuente": "https://umb.edu.co",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Conoce el proceso de inscripción y admisión paso a paso para ser parte de la comunidad UMB. Te acompañamos en cada etapa.",
+    "evidencia": "Inscripciones Abiertas",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unicorsalud": {
     "estado": "abiertas",
-    "fuente": "https://unicorsalud.edu.co/admisiones/",
+    "fuente": "https://unicorsalud.edu.co",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Inscripciones 2027-1",
+    "evidencia": "Inscríbete en Línea",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unicervantes": {
     "estado": "abiertas",
-    "fuente": "https://unicervantes.edu.co/admisiones/",
+    "fuente": "https://unicervantes.edu.co",
     "apertura": null,
     "cierre": null,
-    "evidencia": "Inicia tu proceso. DE ADMISIÓN. En Pregrado o Posgrado. Preinscríbete. Pregrado",
+    "evidencia": "Preinscríbete. Pregrado · Posgrado",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "unisinu": {
     "estado": "proximamente",
@@ -651,7 +665,11 @@
     "evidencia": "Admisiones y matrículas · 2027-1 Fechas para aspirantes nuevos, reingresos, reintegros, transferencias, traslados e ingreso a segundo programa.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": {
+      "estado": "cerradas",
+      "desde": "2026-12-07",
+      "fuente": "https://www.unisinu.edu.co/admisiones/"
+    }
   },
   "cecar": {
     "estado": "abiertas",
@@ -662,20 +680,18 @@
     "confirmado": true,
     "consultado": "2026-10-19",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "mx-unam": {
     "estado": "cerradas",
-    "fuente": "https://www.unam.mx/admision",
-    "apertura": null,
-    "cierre": null,
-    "evidencia": "La 2ª Convocatoria Movilidad Estudiantil Internacional de Licenciatura 2027-2 (Primavera 2027) tuvo su registro del 17 de agosto al 2 de septiembre de 2026.",
+    "fuente": "https://www.escolar.unam.mx/",
+    "apertura": "2026-10-05",
+    "cierre": "2026-10-13",
+    "evidencia": "CRONOGRAMA para las personas aspirantes a ingresar mediante Concurso de Selección Noviembre 2026 al nivel Licenciatura",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "mx-tec": {
     "estado": "abiertas",
@@ -685,7 +701,9 @@
     "evidencia": "Inicia tu proceso de admisión. Inicia tu admisión ahora. ... Fecha esperada de ingreso, Agosto 2027",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "ar-uba": {
     "estado": "proximamente",
@@ -696,8 +714,8 @@
     "confirmado": true,
     "consultado": "2026-10-26",
     "pendiente": {
-      "estado": "cerradas",
-      "desde": "2026-11-30",
+      "estado": "matriculas",
+      "desde": "2026-12-07",
       "fuente": "https://www.cbc.uba.ar/"
     },
     "ultimoIntento": "2026-11-16",
@@ -711,7 +729,11 @@
     "evidencia": "La Universidad Nacional de La Plata fijó entre los días 9 de noviembre y 11 de diciembre, el período de inscripción para las y los aspirantes que quieran ingresar en alguna de las 17 facultades de esta casa de estudios, en el año 2027.",
     "confirmado": true,
     "consultado": "2026-11-23",
-    "pendiente": null,
+    "pendiente": {
+      "estado": "cerradas",
+      "desde": "2026-12-07",
+      "fuente": "https://unlp.edu.ar/pregrado/"
+    },
     "ultimoIntento": "2026-11-30",
     "motivo": "estado no válido"
   },
@@ -720,9 +742,9 @@
     "fuente": "https://www.uchile.cl/admision",
     "apertura": "2027-01-04",
     "cierre": "2027-01-07",
-    "evidencia": "Fechas clave. ... 4 a 7 de enero 2027 Período de postulaciones.",
+    "evidencia": "Periodo de postulaciones · 4 a 7 de enero de 2027.",
     "confirmado": true,
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-07",
     "pendiente": null
   },
   "cl-puc": {
@@ -733,21 +755,19 @@
     "evidencia": "Admisión Centralizada – Sobre la Admisión 2027 y Periodo Oficial de Postulación Proceso de Admisión 2027: Desde: Lunes 4 de enero de 2027 (09:00 hrs.) Hasta: Jueves 7 de enero de 2027 (13:00 hrs.).",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "br-usp": {
-    "estado": "cerradas",
-    "fuente": "https://www.fuvest.br/vestibular-da-usp/",
-    "apertura": "2026-08-17",
-    "cierre": "2026-10-09",
-    "evidencia": "23 de Novembro de 2026 - Divulgação dos locais de prova da 2ª Fase e da lista de convocados para a 2ª Fase. 6 e 7 de Dezembro de 2026 - Realização da 2ª Fase. 26 de Janeiro de 2027 - Divulgação da 1ª Chamada.",
+    "estado": "matriculas",
+    "fuente": "https://www.fuvest.br",
+    "apertura": null,
+    "cierre": null,
+    "evidencia": "Provas da 2ª Fase do Vestibular 2027",
     "confirmado": true,
-    "consultado": "2026-11-23",
-    "pendiente": {
-      "estado": "matriculas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.fuvest.br/noticias/fuvest-divulga-cronograma-completo-do-vestibular-2027/"
-    }
+    "consultado": "2026-12-07",
+    "pendiente": null
   },
   "br-unicamp": {
     "estado": "cerradas",
@@ -757,11 +777,9 @@
     "evidencia": "A Universidade Estadual de Campinas (Unicamp) divulgou nesta segunda-feira, 23 de novembro, os locais de prova da 2ª fase do vestibular 2027.",
     "confirmado": true,
     "consultado": "2026-11-23",
-    "pendiente": {
-      "estado": "matriculas",
-      "desde": "2026-11-30",
-      "fuente": "https://www.unicamp.br/unicamp/noticias/2026/03/30/unicamp-divulga-datas-do-vestibular-2027-inscricoes-serao-realizadas-de-3-31-agosto"
-    }
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "pe-pucp": {
     "estado": "abiertas",
@@ -772,7 +790,7 @@
     "confirmado": true,
     "consultado": "2026-11-23",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "pe-unmsm": {
@@ -784,7 +802,7 @@
     "confirmado": true,
     "consultado": "2026-11-16",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "uy-udelar": {
@@ -795,7 +813,9 @@
     "evidencia": "El período común de ingreso se desarrollará del 3 al 24 de febrero de 2027.",
     "confirmado": true,
     "consultado": "2026-11-30",
-    "pendiente": null
+    "pendiente": null,
+    "ultimoIntento": "2026-12-07",
+    "motivo": "estado no válido"
   },
   "cr-ucr": {
     "estado": "cerradas",
@@ -806,7 +826,7 @@
     "confirmado": true,
     "consultado": "2026-11-23",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "ec-usfq": {
@@ -818,7 +838,7 @@
     "confirmado": true,
     "consultado": "2026-11-23",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "mx-uam": {
@@ -830,7 +850,7 @@
     "confirmado": true,
     "consultado": "2026-11-16",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "cl-usach": {
@@ -842,19 +862,17 @@
     "confirmado": true,
     "consultado": "2026-10-19",
     "pendiente": null,
-    "ultimoIntento": "2026-11-30",
+    "ultimoIntento": "2026-12-07",
     "motivo": "estado no válido"
   },
   "ar-utn": {
     "estado": "abiertas",
-    "fuente": "https://frt.utn.edu.ar/ingreso/2027/",
-    "apertura": "2026-12-11",
-    "cierre": "2026-12-17",
-    "evidencia": "Prueba de Suficiencia Diciembre 2026. Fecha de Inscripción: 11/12/2026 al 17/12/2026.",
+    "fuente": "https://www.frcu.utn.edu.ar/",
+    "apertura": "2026-08-31",
+    "cierre": "2026-12-11",
+    "evidencia": "INSCRIPCIONES: desde el 31 de agosto de 2026 hasta el 11 de diciembre de 2026.",
     "confirmado": true,
-    "consultado": "2026-11-16",
-    "pendiente": null,
-    "ultimoIntento": "2026-11-30",
-    "motivo": "estado no válido"
+    "consultado": "2026-12-07",
+    "pendiente": null
   }
 }
