@@ -2,7 +2,7 @@
   "unal": "cerradas",
   "udea": "cerradas",
   "univalle": "cerradas",
-  "uis": "abiertas",
+  "uis": "cerradas",
   "uptc": "cerradas",
   "unicartagena": "cerradas",
   "uniatlantico": "cerradas",
@@ -18,7 +18,7 @@
   "ufps": "matriculas",
   "unipamplona": "matriculas",
   "uniquindio": "matriculas",
-  "udistrital": "matriculas",
+  "udistrital": "cerradas",
   "upn": "matriculas",
   "unad": "matriculas",
   "sena": "matriculas",
@@ -33,7 +33,7 @@
   "umng": "matriculas",
   "uniandes": "abiertas",
   "javeriana": "abiertas",
-  "uexternado": "matriculas",
+  "uexternado": "abiertas",
   "urosario": "abiertas",
   "unisabana": "matriculas",
   "eafit": "abiertas",
@@ -61,7 +61,7 @@
   "mx-tec": "abiertas",
   "ar-uba": "proximamente",
   "ar-unlp": "cerradas",
-  "cl-uchile": "proximamente",
+  "cl-uchile": "cerradas",
   "cl-puc": "proximamente",
   "br-usp": "matriculas",
   "br-unicamp": "cerradas",
@@ -72,5 +72,5 @@
   "ec-usfq": "abiertas",
   "mx-uam": "cerradas",
   "cl-usach": "cerradas",
-  "ar-utn": "abiertas"
+  "ar-utn": "proximamente"
 }
